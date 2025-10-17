@@ -1,0 +1,30 @@
+1.3.0
+- Major Improvements:
+  - Fixed last question feedback not showing before test completion
+  - Added persistent storage for tested chapters
+  - Improved revision test triggering logic to require consecutive chapters
+  - Added reset progress functionality in FAQ
+
+- Bug Fixes:
+  - Fixed issue where answer feedback wasn't shown for last question
+  - Fixed revision test not showing up after completing consecutive chapters
+  - Fixed progress tracking for revision tests
+
+- New Features:
+  - Added progress reset functionality
+  - Added comprehensive test coverage for answer feedback
+  - Added test coverage for progress reset
+  - Added roadmap system for tracking learning progression
+
+- Technical Improvements:
+  - Enhanced storage system with tested chapters tracking
+  - Improved state management for test completion flow
+  - Added integration tests for answer feedback
+  - Added unit tests for storage system
+  - Added tests for progress roadmap functionality
+
+- UI/UX Improvements:
+  - Added reset progress option in FAQ
+  - Improved feedback visibility and timing
+  - Enhanced test completion flow
+  - Added confirmation dialog for progress reset
